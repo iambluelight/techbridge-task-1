@@ -150,4 +150,7 @@ footer a { color: #8fe36b; }
   .columns { grid-template-columns: 1fr; }
   .btn-dark { margin: 10px 0 0; }
   .code-body { font-size: 0.8rem; padding: 1rem; }
+  nav ul { gap: 10px; }
+  nav a { font-size: 0.85rem; }
+  nav .btn { padding: 6px 14px; font-size: 0.85rem; }
 }
