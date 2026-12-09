@@ -150,27 +150,40 @@ footer a { color: #8fe36b; }
   .columns { grid-template-columns: 1fr; }
   .btn-dark { margin: 10px 0 0; }
   .code-body { font-size: 0.8rem; padding: 1rem; }
-  nav ul { gap: 10px; }
-  nav a { font-size: 0.85rem; }
-  nav .btn { padding: 6px 14px; font-size: 0.85rem; }
 }
 
 /* ===== Hamburger menu ===== */
 .menu-toggle { position: absolute; opacity: 0; width: 1px; height: 1px; }
-.hamburger { display: none; color: white; font-size: 2rem; cursor: pointer; padding: 0 8px; }
+.hamburger { display: none; color: white; font-size: 2rem; line-height: 1; cursor: pointer; padding: 0 8px; }
+.icon-close { display: none; }
 
 @media (max-width: 900px) {
-  header { justify-content: space-between; }
+  header { justify-content: space-between; position: sticky; top: 0; height: 68px; padding: 0 6%; background: #12004f; }
+  .logo img { width: 160px; height: 36px; }
   .hamburger { display: block; }
   .menu-toggle:focus-visible + .hamburger { outline: 2px solid #8fe36b; }
-  nav { display: none; width: 100%; }
+  .menu-toggle:checked + .hamburger .icon-open { display: none; }
+  .menu-toggle:checked + .hamburger .icon-close { display: inline; }
+
+  /* Full-screen menu panel */
+  nav { display: none; position: fixed; top: 68px; left: 0; right: 0; bottom: 0; background: white; padding: 28px 6%; overflow-y: auto; }
   .menu-toggle:checked ~ nav { display: block; }
-  nav ul { flex-direction: column; gap: 16px; margin-bottom: 0; }
-  nav a, nav .btn { font-size: 1rem; }
+  nav ul { flex-direction: column; align-items: stretch; gap: 16px; margin: 0; padding: 0; }
+  nav li a, nav li .btn { display: flex; justify-content: space-between; align-items: center; background: #3b46e0; color: white; padding: 18px 28px; border-radius: 40px; font-size: 1rem; font-weight: 600; box-shadow: 0 6px 16px rgba(59, 70, 224, 0.25); }
+  nav li a::after { content: "\2192"; }
 }
 
-/* Dividers on phones: lines between stacked items */
+/* ===== Phone typography ===== */
 @media (max-width: 600px) {
+  body { font-size: 15px; line-height: 1.6; }
+  .tagline { font-size: 0.9rem; }
+  .hero h1 { font-size: 1.7rem; }
+  .hero p { font-size: 0.95rem; }
+  .btn { font-size: 0.9rem; padding: 9px 20px; }
+  .focus h2, .steps h2 { font-size: 1.4rem; }
+  .card h2 { font-size: 1.1rem; }
+  .columns h3, .step h3 { font-size: 1.05rem; }
+  .code-body { font-size: 0.75rem; }
   .columns > div { border-bottom: 2px solid #3b46e0; }
   .columns > div:last-child { border-bottom: none; }
 }
