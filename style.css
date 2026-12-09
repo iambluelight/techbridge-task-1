@@ -168,3 +168,9 @@ footer a { color: #8fe36b; }
   nav ul { flex-direction: column; gap: 16px; margin-bottom: 0; }
   nav a, nav .btn { font-size: 1rem; }
 }
+
+/* Dividers on phones: lines between stacked items */
+@media (max-width: 600px) {
+  .columns > div { border-bottom: 2px solid #3b46e0; }
+  .columns > div:last-child { border-bottom: none; }
+}
