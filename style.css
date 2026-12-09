@@ -59,7 +59,7 @@ nav a { color: white; text-decoration: none; font-weight: 600; }
 /* ===== Why join ===== */
 .focus { background: #e9f5e4; text-align: center; padding: 70px 6%; }
 .columns { display: grid; grid-template-columns: repeat(4, 1fr); }
-.columns > div { padding: 16px; border-right: 1px solid #9fd68a; }
+.columns > div { padding: 16px; border-right: 1px solid #3b46e0; }
 .columns > div:last-child { border-right: none; }
 
 /* ===== Next steps ===== */
@@ -67,7 +67,7 @@ nav a { color: white; text-decoration: none; font-weight: 600; }
 .step-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .step { background: white; color: #12004f; border-radius: 12px; overflow: hidden; padding-bottom: 24px; }
 .step p { padding: 0 16px; }
-.banner { background: #eeeefc; font-size: 3rem; padding: 28px; }
+.banner { background: #cdd5ff; font-size: 3rem; padding: 28px; }
 
 /* ===== Footer ===== */
 footer { background: #12004f; color: white; text-align: center; padding: 30px 6%; }
@@ -153,4 +153,18 @@ footer a { color: #8fe36b; }
   nav ul { gap: 10px; }
   nav a { font-size: 0.85rem; }
   nav .btn { padding: 6px 14px; font-size: 0.85rem; }
+}
+
+/* ===== Hamburger menu ===== */
+.menu-toggle { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.hamburger { display: none; color: white; font-size: 2rem; cursor: pointer; padding: 0 8px; }
+
+@media (max-width: 900px) {
+  header { justify-content: space-between; }
+  .hamburger { display: block; }
+  .menu-toggle:focus-visible + .hamburger { outline: 2px solid #8fe36b; }
+  nav { display: none; width: 100%; }
+  .menu-toggle:checked ~ nav { display: block; }
+  nav ul { flex-direction: column; gap: 16px; margin-bottom: 0; }
+  nav a, nav .btn { font-size: 1rem; }
 }
