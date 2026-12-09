@@ -154,7 +154,7 @@ footer a { color: #8fe36b; }
 
 /* ===== Hamburger menu ===== */
 .menu-toggle { position: absolute; opacity: 0; width: 1px; height: 1px; }
-.hamburger { display: none; color: white; font-size: 2rem; line-height: 1; cursor: pointer; padding: 0 8px; }
+.hamburger { display: none; color: white; font-size: 1.5rem; line-height: 1; cursor: pointer; padding: 0 8px; }
 .icon-close { display: none; }
 
 @media (max-width: 900px) {
