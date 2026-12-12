@@ -237,7 +237,7 @@ footer {
     }
 
     .footer-links {
-        gap: 40px;
+        gap: 30px;
     }
 
     .contact-card {
@@ -477,3 +477,23 @@ nav a.current { border-bottom: 2px solid #3cb50c; }
 .program { display: flex; flex-direction: column; scroll-margin-top: 90px; }
 .program .btn { margin-top: auto; align-self: flex-start; }
 .skill-list { margin-bottom: 28px; }
+
+
+/* ===== Hamburger button: centred icon ===== */
+@media (max-width: 900px) {
+    header .hamburger {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 42px;
+        height: 42px;
+        padding: 0;
+        box-sizing: border-box;
+        line-height: 1;
+        font-size: 1.5rem;
+    }
+
+    header .hamburger span {
+        line-height: 1;
+    }
+}
