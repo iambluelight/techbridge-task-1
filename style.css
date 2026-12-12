@@ -5,8 +5,8 @@ body { font-family: 'Plus Jakarta Sans', sans-serif; margin: 0; color: #12004f; 
 
 /* ===== Header ===== */
 header { position: absolute; top: 0; width: 100%; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 20px 6%; z-index: 2; }
-.logo { background: white; border-radius: 8px; padding: 4px 8px; }
-.logo img { display: block; width: 200px; height: 44px; object-fit: cover; }
+.logo { background: white; border-radius: 12px; padding: 4px 8px; }
+.logo img { display: block; width: 200px; height: 44px; object-fit: cover;  border-radius: 8px; }
 nav ul { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; list-style: none; padding: 0; }
 nav a { color: white; text-decoration: none; font-weight: 600; }
 
@@ -69,9 +69,222 @@ nav a { color: white; text-decoration: none; font-weight: 600; }
 .step p { padding: 0 16px; }
 .banner { background: #cdd5ff; font-size: 3rem; padding: 28px; }
 
+
 /* ===== Footer ===== */
-footer { background: #12004f; color: white; text-align: center; padding: 30px 6%; }
-footer a { color: #8fe36b; }
+footer {
+    background: #12004f;
+    color: white;
+    padding: 40px 6% 20px;
+}
+
+/* ----- Get in Touch card ----- */
+.footer-contact {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.footer-contact h2 {
+    margin-bottom: 20px;
+}
+
+.contact-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    max-width: 550px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #ffffff;
+    border-bottom: 5px solid #8fe36b;
+    border-radius: 15px;
+}
+
+.contact-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex: 1;
+    padding: 15px 10px;
+    background: #eef0f6;
+    border-radius: 12px;
+    color: #12004f;
+    transition: 0.3s ease;
+}
+
+.contact-item:hover {
+    background: #e0dcf5;
+    transform: translateY(-4px);
+}
+
+.contact-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #12004f;
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 16px;
+}
+
+/* ----- Main footer: logo, Explore and Get Involved in one row, close together ----- */
+.footer-content {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 60px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.footer-brand {
+    max-width: 330px;
+}
+
+/* Logo size: change width and height together (keep about 4.5 : 1) */
+.footer-brand img {
+    display: block;
+    width: 150px;
+    height: 33px;
+    object-fit: cover;
+    background: #ffffff;
+    padding: 4px 8px;
+    box-sizing: content-box;
+    border-radius: 8px;
+    margin-bottom: 18px;
+}
+
+.footer-brand p {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+/* Explore and Get Involved sit side by side, close together */
+.footer-links {
+    display: flex;
+    align-items: flex-start;
+    gap: 50px;
+}
+
+.footer-links div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    min-width: 120px;
+}
+
+.footer-links h3 {
+    color: #8fe36b;
+    margin-bottom: 5px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.footer-links a:not(.btn):hover {
+    color: #8fe36b;
+    padding-left: 4px;
+}
+
+/* ----- Buttons in the footer (Apply Now, Join WhatsApp) ----- */
+.footer-links .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.whatsapp-icon {
+    width: 19px;
+    height: 19px;
+    flex-shrink: 0;
+}
+
+/* ----- Bottom bar ----- */
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    max-width: 1100px;
+    margin: 40px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
+    font-size: 14px;
+}
+
+.footer-bottom a {
+    color: #8fe36b;
+    text-decoration: none;
+}
+
+/* ----- Tablet and phone ----- */
+@media (max-width: 700px) {
+    .footer-content {
+        flex-direction: column;
+        justify-content: flex-start;
+        gap: 30px;
+    }
+
+    .footer-links {
+        gap: 40px;
+    }
+
+    .contact-card {
+        gap: 8px;
+        padding: 12px;
+        margin: 0 10px;
+    }
+
+    .contact-item {
+        padding: 12px 5px;
+        font-size: 13px;
+    }
+
+    .contact-icon {
+        width: 35px;
+        height: 35px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 400px) {
+    .footer-links {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
+
+/* ----- No underlines anywhere in the footer ----- */
+footer,
+footer *,
+footer a,
+footer a:link,
+footer a:visited,
+footer a:hover,
+footer a:focus,
+footer a:active {
+    text-decoration: none;
+}
+
+footer a {
+    border-bottom: none;
+}
+
 
 /* ===== Animations & Hover Effects ===== */
 @keyframes fadeSlideUp {
@@ -154,7 +367,21 @@ footer a { color: #8fe36b; }
 
 /* ===== Hamburger menu ===== */
 .menu-toggle { position: absolute; opacity: 0; width: 1px; height: 1px; }
-.hamburger { display: none; color: white; font-size: 1.3rem; line-height: 1; cursor: pointer; padding: 0 8px; }
+.hamburger {
+    display: none;
+    color: #12004f;
+    font-size: 1.3rem;
+    line-height: 1;
+    cursor: pointer;
+    padding: 10px 12px;
+    background: #ffffff;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.hamburger:hover {
+    background: #e0dcf5;
+}
 .icon-close { display: none; }
 
 @media (max-width: 900px) {
@@ -187,3 +414,53 @@ footer a { color: #8fe36b; }
   .columns > div { border-bottom: 2px solid #3b46e0; }
   .columns > div:last-child { border-bottom: none; }
 }
+
+/* ===== PROGRAMS PAGE (Task 2) ===== */
+.page-hero { background: #12004f; color: white; text-align: center; padding: 170px 6% 90px; }
+.page-hero h1 { font-size: 3rem; line-height: 1.2; max-width: 700px; margin: 10px auto; }
+.page-hero p { max-width: 600px; margin-left: auto; margin-right: auto; }
+nav a.current { border-bottom: 2px solid #3cb50c; }
+
+@media (max-width: 900px) {
+  .page-hero { padding-top: 60px; }
+}
+@media (max-width: 600px) {
+  .page-hero { padding-bottom: 60px; }
+  .page-hero h1 { font-size: 1.7rem; }
+}
+
+/* ===== The two programs ===== */
+.programs-page { text-align: center; padding: 70px 6%; }
+.section-intro { margin-bottom: 36px; }
+.program-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; max-width: 1000px; margin: 0 auto; }
+.program { background: white; text-align: left; padding: 32px 28px; border-radius: 12px; border-top: 6px solid #3b46e0; box-shadow: 0 8px 24px rgba(18,0,79,0.12); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+.program:hover { transform: translateY(-6px); box-shadow: 0 14px 28px rgba(18,0,79,0.16); }
+.program-data { border-top-color: #3cb50c; }
+.program-icon { font-size: 2.4rem; }
+.program h3 { font-size: 1.5rem; margin: 8px 0 4px; }
+.program-focus { font-weight: 600; color: #3b46e0; }
+.program-data .program-focus { color: #1f6b05; }
+.program h4 { margin: 20px 0 8px; }
+.skill-list { list-style: none; padding: 0; margin: 0 0 24px; }
+.skill-list li { padding: 6px 0 6px 28px; position: relative; border-bottom: 1px solid #eceef6; }
+.skill-list li::before { content: "\2713"; position: absolute; left: 0; font-weight: 800; color: #3b46e0; }
+.program-data .skill-list li::before { color: #3cb50c; }
+
+@media (max-width: 900px) {
+  .program-grid { grid-template-columns: 1fr; }
+}
+
+/* ===== Call to action (Programs page) ===== */
+.cta { background: #231a70; color: white; text-align: center; padding: 60px 6%; }
+.cta p { max-width: 560px; margin: 0 auto 24px; }
+.cta .cta-back { margin: 24px auto 0; }
+.cta .cta-back a { color: #8fe36b; text-decoration: none; font-weight: 600; }
+
+/* ===== Learn more link on homepage cards ===== */
+.card-link { color: #3b46e0; font-weight: 600; text-decoration: none; margin-bottom: 16px; }
+.card-link:hover { text-decoration: underline; }
+
+/* ===== Polish: level the program cards ===== */
+.program { display: flex; flex-direction: column; scroll-margin-top: 90px; }
+.program .btn { margin-top: auto; align-self: flex-start; }
+.skill-list { margin-bottom: 28px; }

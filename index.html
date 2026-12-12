@@ -8,7 +8,7 @@
         <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="style.css">
     </head>
-    <body>
+    <body id="top">
           <!-- 1. HEADER: logo and menu -->
         <header>
             <a href="#home" class="logo"><img src="images/techbridge-logo.png" alt="TechBridge logo"></a>
@@ -18,7 +18,7 @@
                 <ul>
                     <li><a href="#home">Home</a></li>
                     <li><a href="#about">About</a></li>
-                    <li><a href="#programs">Programs</a></li>
+                    <li><a href="programs.html">Programs</a></li>
                     <li><a href="#internship">Internship</a></li>
                     <li><a href="#contact" class="btn">Contact Us</a></li>
                 </ul>
@@ -53,22 +53,24 @@
                     <h2>Data Analytics</h2>
                     <p>Learn to turn data into useful insights.</p>
                     <ul class="skills">
-                        <li>Data</li>
-                        <li>Charts</li>
-                        <li>Insights</li>
+                        <li>Spreadsheets</li>
+                        <li>SQL</li>
+                        <li>Data Visualization</li>
                     </ul>
+                    <a href="programs.html#data" class="card-link">Learn more &rarr;</a>
                     <a href="https://forms.gle/8EbdSy5ttGfLZfjv5" class="btn" target="_blank">Apply</a>
                 </article>
                 <article class="card">
                     <div class="icon">💻</div>
                     <h2>Web Development</h2>
-                    <p>Learn to create responsive, user-friendly websites from scratch.</p>
+                    <p>Learn to create responsive, user-friendly websites.</p>
                     <ul class="skills">
                         <li>HTML</li>
                         <li>CSS</li>
-                        <li>Responsive Design</li>
+                        <li>JavaScript</li>
                     </ul>
-                    <a href="https://forms.gle/8EbdSy5ttGfLZfjv5" class="btn" target="_blank">Apply</a>
+                    <a href="programs.html#web" class="card-link">Learn more &rarr;</a>
+                    <a href="https://forms.gle/8EbdSy5ttGfLZfjv5" class="btn" target="_blank">Apply</a>   
                 </article>
                 <article class="card" id="internship">
                     <div class="day-badge">30 Days</div>
@@ -129,18 +131,63 @@
                  </div>
               </section>
     </main>
-             <!-- 6. FOOTER: contact details -->
-              <footer id="contact">
-                <h2>Get in Touch</h2>
-                <p><strong>TechBridge by Baselink Services Limited</strong></p>
-                <p>Bridging Learning to Real-World Experience</p>
-                <p><a href="mailto:techbridgebaslink@gmail.com">techbridgebaslink@gmail.com</a></p>
-                <p>
-                    <a href="https://www.linkedin.com/company/techbridge-services/" target="_blank">LinkedIn</a> | 
-                    <a href="https://www.facebook.com/p/Baselink-Services-100066771475783/" target="_blank">Facebook</a>  
-                </p>
-              </footer>
-              <script>
+            <!-- 6. FOOTER: contact details -->
+             <footer id="contact">
+                <!-- Get in Touch -->
+                 <div class="footer-contact">
+                    <h2>Get in Touch</h2>
+                    <div class="contact-card">
+                        <a href="mailto:techbridgebaslink@gmail.com" class="contact-item">
+                            <span class="contact-icon">&#9993;</span>
+                            <span>Email</span>
+                        </a>
+                        <a href="https://www.linkedin.com/company/techbridge-services/" target="_blank" rel="noopener noreferrer" class="contact-item">
+                            <span class="contact-icon">in</span>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="https://www.facebook.com/p/Baselink-Services-100066771475783/" target="_blank" rel="noopener noreferrer" class="contact-item">
+                            <span class="contact-icon">f</span>
+                            <span>Facebook</span>
+                        </a>
+                    </div>
+                 </div>
+                <!-- Main footer content -->
+                 <div class="footer-content">
+                    <div class="footer-brand">
+                        <img src="images/techbridge-logo.png" alt="TechBridge logo">
+                        <p><strong>TechBridge by Baselink Services Limited</strong></p>
+                        <p>Bridging Learning to Real-World Experience</p>
+                    </div>
+                    
+                    <div class="footer-links">
+                        <div>
+                         <h3>Explore</h3>
+                         <a href="#top">Home</a>
+                         <a href="#about">About</a>
+                         <a href="programs.html">Programs</a>
+                         <a href="#internship">Internship</a>
+                        </div>
+                        
+                        <div>
+                         <h3>Get Involved</h3>
+                         <a href="https://forms.gle/8EbdSy5ttGfLZfjv5" class="btn" target="_blank" rel="noopener noreferrer">Apply Now</a>
+                         <a href="https://chat.whatsapp.com/FqpBvYS4oaK32cXDxc8JIS" class="btn" target="_blank" rel="noopener noreferrer">
+                            <svg class="whatsapp-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+                            Join WhatsApp
+                         </a>
+                        </div>
+                    </div>
+                 </div>
+
+                <!-- Copyright -->
+                 <div class="footer-bottom">
+                    <p>&copy; 2026 TechBridge by Baselink Services Limited. All rights reserved.</p>
+                    <a href="#top">Back to Top &uarr;</a>
+                </div>
+             </footer>
+
+            
+             <script>
                // Close the menu after a link is tapped
                document.querySelectorAll('nav a').forEach(function (link) {
                 link.addEventListener('click', function () {
