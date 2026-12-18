@@ -77,118 +77,31 @@
                     </p>
                 </div>
                 <div class="task-sections">
-
-                    <!-- Data Analytics Track -->
-                    <div class="track-heading">
-                        <h3>Data Analytics Internship</h3>
-                        <p>Develop data analysis skills through eight hands-on projects.</p>
-                    </div>
-                    
-                    <div class="task-grid">
-                        <div class = "task-card">
-                            <h3>Task 1</h3>
-                            <h4>Data Cleaning</h4>
-                            <p class="task-day"><strong>Day:</strong> 1</p>
-                            <p>Identify and correct data-quality issues in a retail transaction dataset.</p>
-                        </div>
-                        <div class = "task-card">
-                            <h3>Task 2</h3>
-                            <h4>Formulas & Pivot Tables</h4>
-                            <p class="task-day"><strong>Day:</strong> 4</p>
-                            <p>Use spreadsheet formulas and pivot tables to analyse the cleaned dataset.</p>
-                        </div>
-                        <div class = "task-card">
-                            <h3>Task 3</h3>
-                            <h4>Data Visualization Dashboard</h4>
-                            <p class="task-day"><strong>Day:</strong> 8</p>
-                            <p>Create a dashboard to present insights from the analysed dataset.</p>
-                        </div>
-                        <div class = "task-card">
-                            <h3>Task 4</h3>
-                            <h4>Introduction to SQL: Basic Data Questions</h4>
-                            <p class="task-day"><strong>Day:</strong> 11</p>
-                            <p>Use SQL to retrieve data and answer basic business questions.</p>
-                        </div>
-                        <div class = "task-card">
-                            <h3>Task 5</h3>
-                            <h4>SQL JOINs & Aggregations</h4>
-                            <p class="task-day"><strong>Day:</strong> 15</p>
-                            <p>Use SQL joins and aggregation functions to analyse data across tables.</p>
-                            </div>
-                        <div class = "task-card">
-                            <h3>Task 6</h3>
-                            <h4>Lookup Functions & Real-World Data Wrangling</h4>
-                            <p class="task-day"><strong>Day:</strong> 19</p>
-                            <p>Apply lookup functions and data-wrangling techniques to real-world data.</p>
-                        </div>
-                        <div class = "task-card">
-                            <h3>Task 7</h3>
-                            <h4>Mini Analysis Project: Employee Retention & Performance</h4>
-                            <p class="task-day"><strong>Day:</strong> 22</p>
-                            <p>Analyse employee data to explore retention and performance patterns.</p>
-                        </div>
-                        <div class = "task-card">
-                            <h3>Task 8</h3>
-                            <h4>Final Capstone Project</h4>
-                            <p class="task-day"><strong>Day:</strong> 26</p>
-                            <p>Apply spreadsheet analysis and SQL skills to complete a final data analysis project.</p>
-                        </div>
+                    <div class="track-selector">
+                        <button type="button" class="track-btn active" data-track="data">
+                            Data Analytics
+                        </button>
+                        <button type="button" class="track-btn" data-track="web">
+                            Web Development
+                        </button>
                     </div>
 
-                    <!-- Web Development Track -->
-                    <div class="track-heading">
-                        <h3>Web Development Internship</h3>
-                        <p>Develop web development skills through eight hands-on tasks.</p>
-                    </div> 
+                    <p class="currently-viewing">Currently Viewing <strong id="current-track">Data Analytics</strong></p>
                     
-                    <div class="task-grid">
-                        <div class="task-card">
-                            <h3>Task 1</h3>
-                            <h4>Build the TechBridge Homepage</h4>
-                            <p class="task-day"><strong>Day:</strong> 1</p>
-                            <p>Create the first version of the TechBridge website using HTML and CSS.</p>
+                    <p class="journey-label">Your Task Schedule</p>
+                    <ol class="journey" id="journey">
+                        <!-- JavaScript will display the days here -->
+                    </ol>
+
+                    <div class="track-content">
+                        <div class="track-heading">
+                            <h3 id="track-title">Data Analytics Internship</h3>
+                            <p id="track-description">
+                                Develop data analysis skills through eight hands-on projects.
+                            </p>
                         </div>
-                        <div class="task-card">
-                            <h3>Task 2</h3>
-                            <h4>Build the TechBridge Programs Experience</h4>
-                            <p class="task-day"><strong>Day:</strong> 4</p>
-                            <p>Create a Programs experience that presents TechBridge's available learning programs.</p>
-                        </div>
-                        <div class="task-card">
-                            <h3>Task 3</h3>
-                            <h4>Build the Internship Tasks Experience</h4>
-                            <p class="task-day"><strong>Day:</strong> 8</p>
-                            <p>Create an interface that presents the TechBridge internship tasks and helps users understand the internship journey.</p>
-                        </div>
-                        <div class="task-card">
-                            <h3>Task 4</h3>
-                            <h4>Build an Interactive Task Tracker</h4>
-                            <p class="task-day"><strong>Day:</strong> 11</p>
-                            <p>Use JavaScript to make the internship task experience interactive and allow progress to be tracked.</p>
-                        </div>
-                        <div class="task-card">
-                            <h3>Task 5</h3>
-                            <h4>Build the Intern Registration Experience</h4>
-                            <p class="task-day"><strong>Day:</strong> 15</p>
-                            <p>Create a professional registration/onboarding interface for TechBridge interns.</p>
-                        </div>
-                        <div class="task-card">
-                            <h3>Task 6</h3>
-                            <h4>Build the Task Submission System</h4>
-                            <p class="task-day"><strong>Day:</strong> 19</p>
-                            <p>Create an interface through which interns can prepare and submit their task work.</p>
-                        </div>
-                        <div class="task-card">
-                            <h3>Task 7</h3>
-                            <h4>Build the Intern Dashboard</h4>
-                            <p class="task-day"><strong>Day:</strong> 22</p>
-                            <p>Create a dashboard where an intern can view their profile, progress, tasks, and submissions.</p>
-                        </div>
-                        <div class="task-card">
-                            <h3>Task 8</h3>
-                            <h4>Build the Complete TechBridge Internship Platform</h4>
-                            <p class="task-day"><strong>Day:</strong> 26</p>
-                            <p>Combine the different components created during the internship into a complete TechBridge platform.</p>
+                        <div class="task-grid" id="task-grid">
+                            <!-- JavaScript will display the selected track's tasks here -->
                         </div>
                     </div>
                 </div>
@@ -268,5 +181,8 @@
                 });
                });
         </script>
+
+        <script src="script.js"></script>
+
     </body>        
 </html>
