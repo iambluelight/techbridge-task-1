@@ -838,3 +838,325 @@ nav a.current { border-bottom: 2px solid #3cb50c; }
         display: none;
     }
 }
+
+/* ===== CHALLENGE HUB (Task 5) ===== */
+
+/* ----- Section and filters ----- */
+.hub {
+    text-align: center;
+    padding: 70px 6%;
+    scroll-margin-top: 80px;
+}
+
+.hub-filters {
+    max-width: 900px;
+    margin: 0 auto 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.filter-label {
+    margin: 0 0 8px;
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #231a70;
+}
+
+.hub-filters .track-selector {
+    margin-bottom: 0;
+    gap: 10px;
+}
+
+.hub-filters .track-btn {
+    padding: 8px 20px;
+    font-size: 0.95rem;
+}
+
+.hub-status {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: 26px 0 24px;
+    font-size: 0.9rem;
+}
+
+.hub-status p {
+    margin: 0;
+    color: #4b4b6b;
+}
+
+.reset-btn {
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #3b46e0;
+    background: none;
+    border: none;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.reset-btn:hover {
+    color: #231a70;
+}
+
+.reset-btn:focus-visible {
+    outline: 3px solid #8fe36b;
+    outline-offset: 2px;
+}
+
+/* ----- Challenge cards (built by challenges.js) ----- */
+.challenge-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.challenge-card {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    background: white;
+    padding: 24px 22px;
+    border-radius: 16px;
+    border-top: 6px solid #3b46e0;
+    box-shadow: 0 8px 24px rgba(18, 0, 79, 0.10);
+    animation: fadeSlideUp 0.5s ease-out backwards;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.challenge-card.data {
+    border-top-color: #2f9a08;
+}
+
+.challenge-card.web {
+    border-top-color: #3b46e0;
+}
+
+.challenge-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(18, 0, 79, 0.16);
+}
+
+.challenge-card h3 {
+    margin: 12px 0 8px;
+    font-size: 1.2rem;
+}
+
+.challenge-card p {
+    margin: 0 0 12px;
+    font-size: 0.95rem;
+}
+
+.challenge-outcome {
+    font-size: 0.88rem;
+    color: #4b4b6b;
+}
+
+.challenge-btn {
+    margin-top: auto;
+    align-self: flex-start;
+    border: none;
+    font-family: inherit;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+
+.challenge-btn:focus-visible {
+    outline: 3px solid #8fe36b;
+    outline-offset: 2px;
+}
+
+/* ----- Tags: track and difficulty ----- */
+.challenge-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tag {
+    display: inline-block;
+    padding: 3px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 800;
+}
+
+.tag-track {
+    background: #e0dcf5;
+    color: #231a70;
+}
+
+.tag-beginner {
+    background: #dff5d2;
+    color: #1f6b05;
+}
+
+.tag-intermediate {
+    background: #dde0fb;
+    color: #2a33b5;
+}
+
+.tag-advanced {
+    background: #231a70;
+    color: white;
+}
+
+/* ----- No results message ----- */
+.no-results {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 30px 24px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(18, 0, 79, 0.08);
+}
+
+.no-results[hidden] {
+    display: none;
+}
+
+/* ----- Details popup (modal) ----- */
+.modal {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(18, 0, 79, 0.65);
+}
+
+.modal[hidden] {
+    display: none;
+}
+
+.modal-box {
+    position: relative;
+    width: 100%;
+    max-width: 620px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 32px 28px 28px;
+    background: white;
+    border-radius: 18px;
+    text-align: left;
+    animation: fadeSlideUp 0.3s ease-out backwards;
+}
+
+.modal-box h3 {
+    margin: 12px 0 14px;
+    font-size: 1.5rem;
+}
+
+.modal-box h4 {
+    margin: 18px 0 4px;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #1f6b05;
+}
+
+.modal-box p {
+    margin: 0;
+}
+
+.modal-box ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.modal-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.modal-box .modal-time {
+    margin: 18px 0 20px;
+}
+
+.modal-close {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    width: 38px;
+    height: 38px;
+    font-size: 1.6rem;
+    line-height: 1;
+    color: #12004f;
+    background: #eef0f6;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.modal-close:hover {
+    background: #e0dcf5;
+}
+
+.modal-close:focus-visible {
+    outline: 3px solid #8fe36b;
+    outline-offset: 2px;
+}
+
+body.modal-open {
+    overflow: hidden;
+}
+
+/* ----- Tablet and phone ----- */
+@media (max-width: 1000px) {
+    .challenge-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .hub {
+        padding: 50px 6%;
+    }
+
+    .challenge-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .modal-columns {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .modal-box {
+        padding: 28px 20px 22px;
+    }
+}
+
+/* ----- Keep "Expected outcome" lined up across cards ----- */
+.challenge-card h3 + p {
+    min-height: 4.56rem;
+}
+
+@media (max-width: 600px) {
+    .challenge-card h3 + p {
+        min-height: 0;
+    }
+}
+
+/* ----- Smaller filter buttons on phones ----- */
+@media (max-width: 600px) {
+    .hub-filters .track-btn {
+        padding: 6px 14px;
+        font-size: 0.85rem;
+    }
+
+    .hub-filters .track-selector {
+        gap: 8px;
+    }
+}
